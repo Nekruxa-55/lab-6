@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>MainWindow</class>
+<widget class="QMainWindow" name="MainWindow">
+<property name="geometry"><rect><x>0</x><y>0</y><width>800</width><height>600</height></rect></property>
+<property name="windowTitle"><string>Лабораторная работа 6</string></property>
+<widget class="QWidget" name="centralwidget"><layout class="QVBoxLayout" name="verticalLayout">
+<item><widget class="QLabel" name="label0"><property name="text"><string>Размер массива (1..100)</string></property></widget></item>
+<item><widget class="QLineEdit" name="lineEditN"></widget></item>
+<item><widget class="QLabel" name="label1"><property name="text"><string>Строк (1..20)</string></property></widget></item>
+<item><widget class="QLineEdit" name="lineEditRows"></widget></item>
+<item><widget class="QLabel" name="label2"><property name="text"><string>Столбцов (1..20)</string></property></widget></item>
+<item><widget class="QLineEdit" name="lineEditCols"></widget></item>
+<item><widget class="QLabel" name="label3"><property name="text"><string>Номер нового столбца</string></property></widget></item>
+<item><widget class="QLineEdit" name="lineEditK"></widget></item>
+<item><widget class="QPushButton" name="pushButton"><property name="text"><string>Выполнить</string></property></widget></item>
+<item><widget class="QPlainTextEdit" name="textOutput"><property name="readOnly"><bool>true</bool></property></widget></item>
+</layout></widget>
+</widget>
+<resources/>
+<connections/>
+</ui>
